@@ -274,6 +274,336 @@
           "src": "assets/packs/unicorns/stickers/happy-cloud.svg"
         }
       ]
+    },
+    {
+      "id": "sweet-treats",
+      "title": "Sweet Treats",
+      "color": "#FF9F1C",
+      "icon": "assets/packs/sweet-treats/icon.svg",
+      "pages": [
+        {
+          "id": "sweet-treats_ice-cream",
+          "title": "Ice Cream Cone",
+          "src": "assets/packs/sweet-treats/ice-cream.svg"
+        },
+        {
+          "id": "sweet-treats_birthday-cake",
+          "title": "Birthday Cake",
+          "src": "assets/packs/sweet-treats/birthday-cake.svg"
+        },
+        {
+          "id": "sweet-treats_donut",
+          "title": "Sprinkle Donut",
+          "src": "assets/packs/sweet-treats/donut.svg"
+        },
+        {
+          "id": "sweet-treats_boba-tea",
+          "title": "Happy Boba Tea",
+          "src": "assets/packs/sweet-treats/boba-tea.svg"
+        },
+        {
+          "id": "sweet-treats_lollipop-jar",
+          "title": "Candy Jar",
+          "src": "assets/packs/sweet-treats/lollipop-jar.svg"
+        },
+        {
+          "id": "sweet-treats_pizza-slice",
+          "title": "Yummy Pizza",
+          "src": "assets/packs/sweet-treats/pizza-slice.svg"
+        }
+      ],
+      "stickers": [
+        {
+          "id": "sweet-treats_stk_cherry",
+          "title": "Cherry",
+          "src": "assets/packs/sweet-treats/stickers/cherry.svg"
+        },
+        {
+          "id": "sweet-treats_stk_sprinkle-donut",
+          "title": "Donut",
+          "src": "assets/packs/sweet-treats/stickers/sprinkle-donut.svg"
+        },
+        {
+          "id": "sweet-treats_stk_popsicle",
+          "title": "Popsicle",
+          "src": "assets/packs/sweet-treats/stickers/popsicle.svg"
+        }
+      ]
+    },
+    {
+      "id": "cute-pets",
+      "title": "Cute Pets",
+      "color": "#F4A261",
+      "icon": "assets/packs/cute-pets/icon.svg",
+      "pages": [
+        {
+          "id": "cute-pets_bunny",
+          "title": "Fluffy Bunny",
+          "src": "assets/packs/cute-pets/bunny.svg"
+        },
+        {
+          "id": "cute-pets_baby-chick",
+          "title": "Baby Chick",
+          "src": "assets/packs/cute-pets/baby-chick.svg"
+        },
+        {
+          "id": "cute-pets_hamster",
+          "title": "Cute Hamster",
+          "src": "assets/packs/cute-pets/hamster.svg"
+        },
+        {
+          "id": "cute-pets_goldfish-bowl",
+          "title": "Goldfish Bowl",
+          "src": "assets/packs/cute-pets/goldfish-bowl.svg"
+        },
+        {
+          "id": "cute-pets_guinea-pig",
+          "title": "Guinea Pig",
+          "src": "assets/packs/cute-pets/guinea-pig.svg"
+        },
+        {
+          "id": "cute-pets_happy-frog",
+          "title": "Lilypad Frog",
+          "src": "assets/packs/cute-pets/happy-frog.svg"
+        }
+      ],
+      "stickers": [
+        {
+          "id": "cute-pets_stk_carrot",
+          "title": "Carrot",
+          "src": "assets/packs/cute-pets/stickers/carrot.svg"
+        },
+        {
+          "id": "cute-pets_stk_paw-heart",
+          "title": "Paw Heart",
+          "src": "assets/packs/cute-pets/stickers/paw-heart.svg"
+        },
+        {
+          "id": "cute-pets_stk_fish-mini",
+          "title": "Goldfish",
+          "src": "assets/packs/cute-pets/stickers/fish-mini.svg"
+        }
+      ]
+    },
+    {
+      "id": "cool-rides",
+      "title": "Cool Rides",
+      "color": "#4361EE",
+      "icon": "assets/packs/cool-rides/icon.svg",
+      "pages": [
+        {
+          "id": "cool-rides_monster-truck",
+          "title": "Monster Truck",
+          "src": "assets/packs/cool-rides/monster-truck.svg"
+        },
+        {
+          "id": "cool-rides_train-engine",
+          "title": "Choo-Choo Train",
+          "src": "assets/packs/cool-rides/train-engine.svg"
+        },
+        {
+          "id": "cool-rides_hot-air-balloon",
+          "title": "Hot Air Balloon",
+          "src": "assets/packs/cool-rides/hot-air-balloon.svg"
+        },
+        {
+          "id": "cool-rides_fire-truck",
+          "title": "Fire Truck",
+          "src": "assets/packs/cool-rides/fire-truck.svg"
+        },
+        {
+          "id": "cool-rides_helicopter",
+          "title": "Helicopter",
+          "src": "assets/packs/cool-rides/helicopter.svg"
+        },
+        {
+          "id": "cool-rides_sports-car",
+          "title": "Sports Car",
+          "src": "assets/packs/cool-rides/sports-car.svg"
+        }
+      ],
+      "stickers": [
+        {
+          "id": "cool-rides_stk_balloon-mini",
+          "title": "Balloon",
+          "src": "assets/packs/cool-rides/stickers/balloon-mini.svg"
+        },
+        {
+          "id": "cool-rides_stk_traffic-light",
+          "title": "Traffic Light",
+          "src": "assets/packs/cool-rides/stickers/traffic-light.svg"
+        },
+        {
+          "id": "cool-rides_stk_wheel",
+          "title": "Cool Wheel",
+          "src": "assets/packs/cool-rides/stickers/wheel.svg"
+        }
+      ]
+    },
+    {
+      "id": "bugs-blooms",
+      "title": "Bugs & Blooms",
+      "color": "#52B788",
+      "icon": "assets/packs/bugs-blooms/icon.svg",
+      "pages": [
+        {
+          "id": "bugs-blooms_ladybug",
+          "title": "Lucky Ladybug",
+          "src": "assets/packs/bugs-blooms/ladybug.svg"
+        },
+        {
+          "id": "bugs-blooms_bumblebee",
+          "title": "Fuzzy Bee",
+          "src": "assets/packs/bugs-blooms/bumblebee.svg"
+        },
+        {
+          "id": "bugs-blooms_snail",
+          "title": "Garden Snail",
+          "src": "assets/packs/bugs-blooms/snail.svg"
+        },
+        {
+          "id": "bugs-blooms_caterpillar",
+          "title": "Smile Caterpillar",
+          "src": "assets/packs/bugs-blooms/caterpillar.svg"
+        },
+        {
+          "id": "bugs-blooms_sunflower-pot",
+          "title": "Happy Sunflower",
+          "src": "assets/packs/bugs-blooms/sunflower-pot.svg"
+        },
+        {
+          "id": "bugs-blooms_mushroom-house",
+          "title": "Mushroom House",
+          "src": "assets/packs/bugs-blooms/mushroom-house.svg"
+        }
+      ],
+      "stickers": [
+        {
+          "id": "bugs-blooms_stk_leaf",
+          "title": "Green Leaf",
+          "src": "assets/packs/bugs-blooms/stickers/leaf.svg"
+        },
+        {
+          "id": "bugs-blooms_stk_bee-mini",
+          "title": "Little Bee",
+          "src": "assets/packs/bugs-blooms/stickers/bee-mini.svg"
+        },
+        {
+          "id": "bugs-blooms_stk_ladybug-mini",
+          "title": "Ladybug",
+          "src": "assets/packs/bugs-blooms/stickers/ladybug-mini.svg"
+        }
+      ]
+    },
+    {
+      "id": "sparkle-style",
+      "title": "Sparkle & Style",
+      "color": "#F72585",
+      "icon": "assets/packs/sparkle-style/icon.svg",
+      "pages": [
+        {
+          "id": "sparkle-style_star-sunglasses",
+          "title": "Star Sunglasses",
+          "src": "assets/packs/sparkle-style/star-sunglasses.svg"
+        },
+        {
+          "id": "sparkle-style_fancy-bow",
+          "title": "Ribbon Bow",
+          "src": "assets/packs/sparkle-style/fancy-bow.svg"
+        },
+        {
+          "id": "sparkle-style_ballet-slippers",
+          "title": "Ballet Slippers",
+          "src": "assets/packs/sparkle-style/ballet-slippers.svg"
+        },
+        {
+          "id": "sparkle-style_magic-teapot",
+          "title": "Cozy Teapot",
+          "src": "assets/packs/sparkle-style/magic-teapot.svg"
+        },
+        {
+          "id": "sparkle-style_butterfly-mask",
+          "title": "Butterfly Mask",
+          "src": "assets/packs/sparkle-style/butterfly-mask.svg"
+        },
+        {
+          "id": "sparkle-style_heart-backpack",
+          "title": "Heart Backpack",
+          "src": "assets/packs/sparkle-style/heart-backpack.svg"
+        }
+      ],
+      "stickers": [
+        {
+          "id": "sparkle-style_stk_bow-mini",
+          "title": "Pink Bow",
+          "src": "assets/packs/sparkle-style/stickers/bow-mini.svg"
+        },
+        {
+          "id": "sparkle-style_stk_diamond",
+          "title": "Gem Diamond",
+          "src": "assets/packs/sparkle-style/stickers/diamond.svg"
+        },
+        {
+          "id": "sparkle-style_stk_sparkle-star",
+          "title": "Sparkle",
+          "src": "assets/packs/sparkle-style/stickers/sparkle-star.svg"
+        }
+      ]
+    },
+    {
+      "id": "mandalas-fun",
+      "title": "Mandalas & Fun",
+      "color": "#7209B7",
+      "icon": "assets/packs/mandalas-fun/icon.svg",
+      "pages": [
+        {
+          "id": "mandalas-fun_flower-mandala",
+          "title": "Flower Mandala",
+          "src": "assets/packs/mandalas-fun/flower-mandala.svg"
+        },
+        {
+          "id": "mandalas-fun_starburst-mandala",
+          "title": "Star Mandala",
+          "src": "assets/packs/mandalas-fun/starburst-mandala.svg"
+        },
+        {
+          "id": "mandalas-fun_sun-mandala",
+          "title": "Sunny Mandala",
+          "src": "assets/packs/mandalas-fun/sun-mandala.svg"
+        },
+        {
+          "id": "mandalas-fun_heart-wreath",
+          "title": "Heart Wreath",
+          "src": "assets/packs/mandalas-fun/heart-wreath.svg"
+        },
+        {
+          "id": "mandalas-fun_geometric-quilt",
+          "title": "Pattern Quilt",
+          "src": "assets/packs/mandalas-fun/geometric-quilt.svg"
+        },
+        {
+          "id": "mandalas-fun_spiral-shell",
+          "title": "Spiral Shell",
+          "src": "assets/packs/mandalas-fun/spiral-shell.svg"
+        }
+      ],
+      "stickers": [
+        {
+          "id": "mandalas-fun_stk_swirl",
+          "title": "Magic Swirl",
+          "src": "assets/packs/mandalas-fun/stickers/swirl.svg"
+        },
+        {
+          "id": "mandalas-fun_stk_flower-badge",
+          "title": "Daisy Badge",
+          "src": "assets/packs/mandalas-fun/stickers/flower-badge.svg"
+        },
+        {
+          "id": "mandalas-fun_stk_peace-heart",
+          "title": "Sunny Heart",
+          "src": "assets/packs/mandalas-fun/stickers/peace-heart.svg"
+        }
+      ]
     }
   ]
 }

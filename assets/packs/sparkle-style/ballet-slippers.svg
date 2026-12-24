@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+<path d="M365 405 C325 495 310 695 405 785 C495 795 525 675 505 495 C495 415 445 375 365 405 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="425" cy="465" rx="56" ry="62" transform="rotate(-12 425 465)" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M385 390 Q315 245 435 165 Q535 235 455 390" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M405 390 Q465 315 395 245" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M835 405 C875 495 890 695 795 785 C705 795 675 675 695 495 C705 415 755 375 835 405 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="775" cy="465" rx="56" ry="62" transform="rotate(12 775 465)" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M815 390 Q885 245 765 165 Q665 235 745 390" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M795 390 Q735 315 805 245" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600.0 368.5 C533.3 330.8 536.2 275.7 600.0 310.5 C663.8 275.7 666.7 330.8 600.0 368.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M225.0 259.0 L235.7 284.3 L261.0 295.0 L235.7 305.7 L225.0 331.0 L214.3 305.7 L189.0 295.0 L214.3 284.3 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M975.0 259.0 L985.7 284.3 L1011.0 295.0 L985.7 305.7 L975.0 331.0 L964.3 305.7 L939.0 295.0 L964.3 284.3 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600.0 643.0 L612.5 672.5 L642.0 685.0 L612.5 697.5 L600.0 727.0 L587.5 697.5 L558.0 685.0 L587.5 672.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>

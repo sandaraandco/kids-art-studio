@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kids-art-studio-v7';
+const CACHE_NAME = 'kids-art-studio-v8';
 
 // Core shell files precached immediately on install (relative ./ paths for GitHub Pages + offline portability)
 const CORE_ASSETS = [
