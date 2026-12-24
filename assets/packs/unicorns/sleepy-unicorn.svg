@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M185 135 A75 75 0 1 0 275 225 A58 58 0 1 1 185 135 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M965.0 139.0 L976.8 168.8 L1008.7 170.8 L984.0 191.2 L992.0 222.2 L965.0 205.0 L938.0 222.2 L946.0 191.2 L921.3 170.8 L953.2 168.8 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M1035.0 285.0 L1043.2 303.7 L1063.5 305.7 L1048.3 319.3 L1052.6 339.3 L1035.0 329.0 L1017.4 339.3 L1021.7 319.3 L1006.5 305.7 L1026.8 303.7 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Big Fluffy Cloud -->
+          <path d="M235 695 C140 695 140 545 250 535 C275 435 425 420 495 495 C565 440 715 445 765 535 C875 515 965 585 945 695 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Curled Baby Unicorn -->
+          <polygon points="685,295 755,210 725,320" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M625 325 C715 295 785 355 765 425 C750 465 695 470 675 455 C695 510 665 565 565 565 L445 565 C375 565 365 465 445 455 L565 455 C575 395 585 340 625 325 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Closed happy eyes -->
+          <path d="M685 375 Q705 392 725 375" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M595 340 C535 330 500 370 520 415 C555 415 585 385 595 340 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

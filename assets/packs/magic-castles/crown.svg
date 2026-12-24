@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M200.0 168.0 L210.6 195.4 L239.9 197.0 L217.1 215.6 L224.7 244.0 L200.0 228.0 L175.3 244.0 L182.9 215.6 L160.1 197.0 L189.4 195.4 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M1000.0 168.0 L1010.6 195.4 L1039.9 197.0 L1017.1 215.6 L1024.7 244.0 L1000.0 228.0 L975.3 244.0 L982.9 215.6 L960.1 197.0 L989.4 195.4 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Crown Body -->
+          <path d="M220 645 L175 295 L385 445 L600 220 L815 445 L1025 295 L980 645 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Crown Base Band -->
+          <rect x="210" y="645" width="780" height="90" rx="22" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Top Pearl Circles -->
+          <circle cx="170" cy="275" r="32" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="600" cy="195" r="42" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="1030" cy="275" r="32" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Center Heart & Side Gems -->
+          <path d="M600 544 C523 502 516 439 565 439 C593 439 600 469.8 600 469.8 C600 469.8 607 439 635 439 C684 439 677 502 600 544 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="365,525 415,475 465,525 415,575" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="735,525 785,475 835,525 785,575" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="350" cy="690" r="24" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="600" cy="690" r="28" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="850" cy="690" r="24" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

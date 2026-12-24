@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M180.0 133.0 L190.6 160.4 L219.9 162.0 L197.1 180.6 L204.7 209.0 L180.0 193.0 L155.3 209.0 L162.9 180.6 L140.1 162.0 L169.4 160.4 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M995.0 149.0 L1006.8 178.8 L1038.7 180.8 L1014.0 201.2 L1022.0 232.2 L995.0 215.0 L968.0 232.2 L976.0 201.2 L951.3 180.8 L983.2 178.8 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M1030.0 588.0 L1038.2 608.7 L1060.4 610.1 L1043.3 624.3 L1048.8 645.9 L1030.0 634.0 L1011.2 645.9 L1016.7 624.3 L999.6 610.1 L1021.8 608.7 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="215" cy="560" r="58" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Fins -->
+          <path d="M475 495 L355 625 L460 645 L495 570 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M725 495 L845 625 L740 645 L705 570 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Rocket body -->
+          <path d="M600 90 C715 190 755 375 710 615 L490 615 C445 375 485 190 600 90 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Nose cone divider -->
+          <path d="M510 240 L690 240" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Porthole window -->
+          <circle cx="600" cy="365" r="72" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="600" cy="365" r="46" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Exhaust & Flame -->
+          <rect x="525" y="615" width="150" height="40" rx="10" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M535 655 C515 745 565 820 600 845 C635 820 685 745 665 655 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M565 655 C560 715 580 760 600 780 C620 760 640 715 635 655 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

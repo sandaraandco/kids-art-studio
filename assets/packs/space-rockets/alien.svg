@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M70 765 Q600 715 1130 765 L1130 840 L70 840 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M195.0 135.0 L205.0 161.2 L233.0 162.6 L211.2 180.3 L218.5 207.4 L195.0 192.0 L171.5 207.4 L178.8 180.3 L157.0 162.6 L185.0 161.2 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M1010.0 153.0 L1020.6 180.4 L1049.9 182.0 L1027.1 200.6 L1034.7 229.0 L1010.0 213.0 L985.3 229.0 L992.9 200.6 L970.1 182.0 L999.4 180.4 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Glass Dome -->
+          <path d="M405 420 C405 225 795 225 795 420 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Alien inside dome -->
+          <ellipse cx="600" cy="345" rx="90" ry="72" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="555" cy="335" r="18" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="600" cy="315" r="18" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="645" cy="335" r="18" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="555" cy="335" r="7" fill="#1A1A1A"/>
+          <circle cx="600" cy="315" r="7" fill="#1A1A1A"/>
+          <circle cx="645" cy="335" r="7" fill="#1A1A1A"/>
+          <path d="M570 375 Q600 398 630 375" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- UFO Saucer -->
+          <ellipse cx="600" cy="470" rx="345" ry="95" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="345" cy="470" r="28" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="470" cy="505" r="28" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="600" cy="518" r="28" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="730" cy="505" r="28" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="855" cy="470" r="28" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Tractor Beam -->
+          <polygon points="505,560 695,560 760,745 440,745" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

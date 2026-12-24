@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <!-- Upper Wings -->
+          <path d="M580 390 C460 155 180 140 190 325 C200 455 420 480 580 445 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M620 390 C740 155 1020 140 1010 325 C1000 455 780 480 620 445 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Lower Wings -->
+          <path d="M580 455 C415 470 245 545 275 665 C305 765 485 735 580 555 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M620 455 C785 470 955 545 925 665 C895 765 715 735 620 555 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Wing spots -->
+          <circle cx="335" cy="305" r="56" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="865" cy="305" r="56" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="435" cy="375" r="32" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="765" cy="375" r="32" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="395" cy="625" r="46" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="805" cy="625" r="46" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Body & Head -->
+          <ellipse cx="600" cy="485" rx="34" ry="155" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="600" cy="300" r="46" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="583" cy="292" r="8" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="587" cy="288" r="5" fill="#1A1A1A"/>
+          <circle cx="617" cy="292" r="8" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="621" cy="288" r="5" fill="#1A1A1A"/>
+          <path d="M585 258 C550 185 505 175 495 195" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M615 258 C650 185 695 175 705 195" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="492" cy="198" r="14" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="708" cy="198" r="14" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="190.6" cy="770.0" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="175.3" cy="796.5" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="144.7" cy="796.5" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="129.4" cy="770.0" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="144.7" cy="743.5" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="175.3" cy="743.5" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="160" cy="770" r="19.8" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="1070.6" cy="770.0" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1055.3" cy="796.5" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1024.7" cy="796.5" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1009.4" cy="770.0" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1024.7" cy="743.5" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1055.3" cy="743.5" r="18.0" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1040" cy="770" r="19.8" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

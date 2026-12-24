@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <!-- Moon & Stars -->
+          <path d="M180 120 A75 75 0 1 0 265 215 A58 58 0 1 1 180 120 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M960.0 123.0 L970.6 150.4 L999.9 152.0 L977.1 170.6 L984.7 199.0 L960.0 183.0 L935.3 199.0 L942.9 170.6 L920.1 152.0 L949.4 150.4 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M1060.0 232.0 L1067.1 250.3 L1086.6 251.3 L1071.4 263.7 L1076.5 282.7 L1060.0 272.0 L1043.5 282.7 L1048.6 263.7 L1033.4 251.3 L1052.9 250.3 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Branch -->
+          <path d="M90 660 L1110 660 L1110 715 L90 715 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Leaves on branch -->
+          <path d="M220 660 C200 600 265 570 295 620 C275 655 245 660 220 660 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M950 660 C980 595 1045 615 1020 660 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Owl body -->
+          <path d="M430 220 L485 265 C545 245 655 245 715 265 L770 220 C800 325 815 535 735 655 L465 655 C385 535 400 325 430 220 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Wings -->
+          <path d="M420 400 C355 455 365 585 445 625 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M780 400 C845 455 835 585 755 625 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Belly -->
+          <ellipse cx="600" cy="535" rx="115" ry="105" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Big eyes & beak -->
+          <circle cx="525" cy="355" r="65" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="675" cy="355" r="65" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="525" cy="355" r="26" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="529" cy="351" r="10.4" fill="#1A1A1A"/>
+          <circle cx="675" cy="355" r="26" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="679" cy="351" r="10.4" fill="#1A1A1A"/>
+          <polygon points="575,395 625,395 600,442" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Feet -->
+          <ellipse cx="525" cy="665" rx="34" ry="18" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <ellipse cx="675" cy="665" rx="34" ry="18" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

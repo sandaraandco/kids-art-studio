@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M235 760 C150 760 150 615 265 605 C295 520 420 510 485 570 C560 515 660 515 725 570 C795 510 920 520 945 605 C1050 615 1050 760 965 760 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Spires -->
+          <rect x="335" y="375" width="120" height="230" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="315,375 475,375 395,215" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="745" y="375" width="120" height="230" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="725,375 885,375 805,215" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="455" y="315" width="290" height="285" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="435,315 765,315 600,115" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M545 600 L545 485 A55 55 0 0 1 655 485 L655 600 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M600 426.5 C550.5 399.5 546 359 577.5 359 C595.5 359 600 378.8 600 378.8 C600 378.8 604.5 359 622.5 359 C654 359 649.5 399.5 600 426.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M215 253 C171 229 167 193 195 193 C211 193 215 210.6 215 210.6 C215 210.6 219 193 235 193 C263 193 259 229 215 253 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M985 253 C941 229 937 193 965 193 C981 193 985 210.6 985 210.6 C985 210.6 989 193 1005 193 C1033 193 1029 229 985 253 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

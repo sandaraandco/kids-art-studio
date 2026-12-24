@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M70 765 Q600 725 1130 765 L1130 840 L70 840 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Wing -->
+          <path d="M475 415 C365 250 215 280 230 415 C285 405 320 445 335 495 C385 470 430 490 465 520 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Horns & Ear -->
+          <polygon points="560,185 535,105 600,155" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="680,175 720,105 725,185" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Dragon Body & Head -->
+          <path d="M620 155 C740 145 820 225 795 310 C775 355 720 365 690 380 C725 460 735 615 660 715 L595 755 L525 755 L530 705 L440 705 C330 705 245 645 205 560 C275 595 355 585 405 535 C445 480 460 390 495 275 C515 205 560 165 620 155 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Belly -->
+          <path d="M635 395 C690 455 690 615 605 665 C555 675 510 640 520 555 C530 475 575 410 635 395 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="675" cy="225" r="18" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="679" cy="221" r="7.2" fill="#1A1A1A"/>
+          <path d="M700 300 Q745 318 785 290" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Cute Flame Puff -->
+          <path d="M830 300 C885 260 955 285 950 335 C945 375 885 380 830 335 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

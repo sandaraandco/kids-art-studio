@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M70 760 Q600 690 1130 760 L1130 840 L70 840 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <ellipse cx="260" cy="795" rx="65" ry="22" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <ellipse cx="940" cy="785" rx="52" ry="18" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M210.0 138.0 L220.6 165.4 L249.9 167.0 L227.1 185.6 L234.7 214.0 L210.0 198.0 L185.3 214.0 L192.9 185.6 L170.1 167.0 L199.4 165.4 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="990" cy="180" r="75" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Backpack -->
+          <rect x="440" y="395" width="320" height="205" rx="35" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Helmet -->
+          <circle cx="600" cy="280" r="145" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="495" y="210" width="210" height="135" rx="55" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="555" cy="275" r="14" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="559" cy="271" r="5.6000000000000005" fill="#1A1A1A"/>
+          <circle cx="645" cy="275" r="14" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="649" cy="271" r="5.6000000000000005" fill="#1A1A1A"/>
+          <path d="M572 308 Q600 328 628 308" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Suit Body -->
+          <rect x="490" y="415" width="220" height="205" rx="36" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="545" y="465" width="110" height="75" rx="14" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Arms & Legs -->
+          <path d="M490 435 L385 505 L415 555 L495 495 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M710 435 L815 390 L835 445 L710 495 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="505" y="620" width="78" height="125" rx="22" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="617" y="620" width="78" height="125" rx="22" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Flag -->
+          <rect x="835" y="295" width="14" height="230" rx="6" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="849" y="295" width="145" height="92" rx="10" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M920.0 315.0 L926.5 332.1 L944.7 333.0 L930.5 344.4 L935.3 362.0 L920.0 352.0 L904.7 362.0 L909.5 344.4 L895.3 333.0 L913.5 332.1 Z" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <circle cx="970" cy="160" r="68" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M174.5 168.75 C141.25 168.75 141.25 116.5 184 116.5 C198.25 78.5 255.25 73.75 274.25 107 C312.25 83.25 359.75 116.5 340.75 168.75 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M70 765 Q600 715 1130 765 L1130 840 L70 840 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Tree on left -->
+          <rect x="135" y="420" width="60" height="320" rx="16" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="165" cy="340" r="105" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="105" cy="390" r="65" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="225" cy="390" r="65" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Brontosaurus -->
+          <path d="M415 215 C465 200 520 225 515 275 C510 315 475 330 455 340 C465 440 495 500 570 500 C695 500 795 545 835 620 C905 635 975 615 1030 570 C990 650 910 685 815 685 L775 755 L705 755 L710 685 L560 685 L555 755 L485 755 L490 665 C430 615 410 495 395 350 C370 325 375 235 415 215 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="640" cy="565" r="34" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="725" cy="595" r="24" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="575" cy="605" r="22" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="440" cy="255" r="14" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="444" cy="251" r="5.6000000000000005" fill="#1A1A1A"/>
+          <path d="M395 295 Q425 315 450 295" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

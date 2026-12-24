@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M210.0 130.0 L221.8 158.8 L252.8 161.1 L229.0 181.2 L236.5 211.4 L210.0 195.0 L183.5 211.4 L191.0 181.2 L167.2 161.1 L198.2 158.8 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M980.0 117.0 L989.4 142.1 L1016.1 143.3 L995.2 159.9 L1002.3 185.7 L980.0 171.0 L957.7 185.7 L964.8 159.9 L943.9 143.3 L970.6 142.1 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M245.0 670.0 L253.8 692.9 L278.3 694.2 L259.3 709.6 L265.6 733.3 L245.0 720.0 L224.4 733.3 L230.7 709.6 L211.7 694.2 L236.2 692.9 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="965" cy="690" r="54" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Planet Sphere -->
+          <circle cx="600" cy="450" r="195" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Stripes on Planet -->
+          <path d="M430 355 Q600 390 770 355" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M415 520 Q600 560 785 520" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Front Ring Band -->
+          <path d="M235 510 C215 415 395 330 635 365 C875 400 995 495 965 565 C935 635 735 640 535 605 C335 570 250 565 235 510 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Cute face on planet -->
+          <circle cx="545" cy="445" r="16" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="549" cy="441" r="6.4" fill="#1A1A1A"/>
+          <circle cx="655" cy="445" r="16" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="659" cy="441" r="6.4" fill="#1A1A1A"/>
+          <path d="M570 485 Q600 512 630 485" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

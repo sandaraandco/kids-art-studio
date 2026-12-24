@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M80 760 Q600 730 1120 760 L1120 840 L80 840 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Floppy ears -->
+          <path d="M430 220 C340 215 295 320 330 410 C360 445 415 415 430 345 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M770 220 C860 215 905 320 870 410 C840 445 785 415 770 345 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Head -->
+          <ellipse cx="600" cy="300" rx="175" ry="155" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Snout -->
+          <ellipse cx="600" cy="355" rx="75" ry="52" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <ellipse cx="600" cy="332" rx="28" ry="18" fill="#1A1A1A"/>
+          <path d="M570 370 Q600 398 630 370" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="525" cy="265" r="18" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="529" cy="261" r="7.2" fill="#1A1A1A"/>
+          <circle cx="675" cy="265" r="18" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="679" cy="261" r="7.2" fill="#1A1A1A"/>
+          <!-- Collar + Tag -->
+          <rect x="495" y="445" width="210" height="40" rx="18" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="600" cy="508" r="28" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Body -->
+          <path d="M475 485 C425 565 425 695 485 745 L715 745 C775 695 775 565 725 485 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Paws -->
+          <ellipse cx="515" cy="735" rx="52" ry="30" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <ellipse cx="685" cy="735" rx="52" ry="30" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Tail -->
+          <path d="M745 645 C825 620 865 545 840 505 C815 485 785 545 745 590 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Dog bone on ground -->
+          <path d="M200 710 C175 690 155 720 180 740 C155 760 175 790 200 770 L300 770 C325 790 345 760 320 740 C345 720 325 690 300 710 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

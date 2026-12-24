@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M70 740 Q600 695 1130 740 L1130 840 L70 840 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M200.0 132.0 L209.4 157.1 L236.1 158.3 L215.2 174.9 L222.3 200.7 L200.0 186.0 L177.7 200.7 L184.8 174.9 L163.9 158.3 L190.6 157.1 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M970.0 116.0 L980.6 145.4 L1011.8 146.4 L987.1 165.6 L995.9 195.6 L970.0 178.0 L944.1 195.6 L952.9 165.6 L928.2 146.4 L959.4 145.4 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Solar Wing -->
+          <rect x="260" y="420" width="175" height="90" rx="12" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="318" y1="420" x2="318" y2="510" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="376" y1="420" x2="376" y2="510" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Dish & Mast -->
+          <rect x="495" y="260" width="28" height="145" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M445 190 A75 75 0 0 0 575 265 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Camera Head -->
+          <rect x="695" y="230" width="135" height="82" rx="20" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="742" y="312" width="38" height="93" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="740" cy="271" r="20" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="792" cy="271" r="14" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Rover Chassis -->
+          <rect x="435" y="405" width="390" height="185" rx="34" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="490" y="450" width="150" height="95" rx="16" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- 3 Big Wheels -->
+          <circle cx="445" cy="655" r="78" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="445" cy="655" r="34" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="630" cy="655" r="78" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="630" cy="655" r="34" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="815" cy="655" r="78" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="815" cy="655" r="34" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

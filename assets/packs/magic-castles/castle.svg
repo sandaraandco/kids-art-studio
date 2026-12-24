@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M134 177.5 C102.5 177.5 102.5 128 143 128 C156.5 92 210.5 87.5 228.5 119 C264.5 96.5 309.5 128 291.5 177.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M899 197.5 C867.5 197.5 867.5 148 908 148 C921.5 112 975.5 107.5 993.5 139 C1029.5 116.5 1074.5 148 1056.5 197.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M70 770 L1130 770 L1130 840 L70 840 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Left Tower -->
+          <rect x="240" y="340" width="150" height="430" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="220,340 410,340 315,175" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="310" y="105" width="10" height="70" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="320,105 390,128 320,152" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M285 460 A30 30 0 0 1 345 460 L345 530 L285 530 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Right Tower -->
+          <rect x="810" y="340" width="150" height="430" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="790,340 980,340 885,175" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="880" y="105" width="10" height="70" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="890,105 960,128 890,152" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M855 460 A30 30 0 0 1 915 460 L915 530 L855 530 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Center Keep -->
+          <rect x="390" y="410" width="420" height="360" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="515" y="250" width="170" height="160" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="495,250 705,250 600,95" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M565 320 A35 35 0 0 1 635 320 L635 385 L565 385 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Big Arched Door -->
+          <path d="M510 770 L510 615 A90 90 0 0 1 690 615 L690 770 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="600" y1="525" x2="600" y2="770" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

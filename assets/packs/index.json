@@ -1,0 +1,279 @@
+{
+  "packs": [
+    {
+      "id": "animals-dinos",
+      "title": "Animals & Dinos",
+      "color": "#8AC926",
+      "icon": "assets/packs/animals-dinos/icon.svg",
+      "pages": [
+        {
+          "id": "animals-dinos_trex",
+          "title": "Happy T-Rex",
+          "src": "assets/packs/animals-dinos/trex.svg"
+        },
+        {
+          "id": "animals-dinos_bronto",
+          "title": "Long-Neck Dino",
+          "src": "assets/packs/animals-dinos/bronto.svg"
+        },
+        {
+          "id": "animals-dinos_puppy",
+          "title": "Happy Puppy",
+          "src": "assets/packs/animals-dinos/puppy.svg"
+        },
+        {
+          "id": "animals-dinos_kitty",
+          "title": "Curious Kitty",
+          "src": "assets/packs/animals-dinos/kitty.svg"
+        },
+        {
+          "id": "animals-dinos_butterfly",
+          "title": "Butterfly",
+          "src": "assets/packs/animals-dinos/butterfly.svg"
+        },
+        {
+          "id": "animals-dinos_owl",
+          "title": "Wise Owl",
+          "src": "assets/packs/animals-dinos/owl.svg"
+        }
+      ],
+      "stickers": [
+        {
+          "id": "animals-dinos_stk_paw",
+          "title": "Puppy Paw",
+          "src": "assets/packs/animals-dinos/stickers/paw.svg"
+        },
+        {
+          "id": "animals-dinos_stk_dino-egg",
+          "title": "Dino Egg",
+          "src": "assets/packs/animals-dinos/stickers/dino-egg.svg"
+        },
+        {
+          "id": "animals-dinos_stk_mini-butterfly",
+          "title": "Butterfly",
+          "src": "assets/packs/animals-dinos/stickers/mini-butterfly.svg"
+        }
+      ]
+    },
+    {
+      "id": "space-rockets",
+      "title": "Space & Rockets",
+      "color": "#1982C4",
+      "icon": "assets/packs/space-rockets/icon.svg",
+      "pages": [
+        {
+          "id": "space-rockets_rocket",
+          "title": "Rocket Ship",
+          "src": "assets/packs/space-rockets/rocket.svg"
+        },
+        {
+          "id": "space-rockets_saturn",
+          "title": "Ringed Planet",
+          "src": "assets/packs/space-rockets/saturn.svg"
+        },
+        {
+          "id": "space-rockets_astronaut",
+          "title": "Space Explorer",
+          "src": "assets/packs/space-rockets/astronaut.svg"
+        },
+        {
+          "id": "space-rockets_rover",
+          "title": "Moon Rover",
+          "src": "assets/packs/space-rockets/rover.svg"
+        },
+        {
+          "id": "space-rockets_alien",
+          "title": "UFO Alien",
+          "src": "assets/packs/space-rockets/alien.svg"
+        },
+        {
+          "id": "space-rockets_shooting-star",
+          "title": "Shooting Star",
+          "src": "assets/packs/space-rockets/shooting-star.svg"
+        }
+      ],
+      "stickers": [
+        {
+          "id": "space-rockets_stk_gold-star",
+          "title": "Gold Star",
+          "src": "assets/packs/space-rockets/stickers/gold-star.svg"
+        },
+        {
+          "id": "space-rockets_stk_mini-planet",
+          "title": "Planet",
+          "src": "assets/packs/space-rockets/stickers/mini-planet.svg"
+        },
+        {
+          "id": "space-rockets_stk_mini-rocket",
+          "title": "Rocket",
+          "src": "assets/packs/space-rockets/stickers/mini-rocket.svg"
+        }
+      ]
+    },
+    {
+      "id": "magic-castles",
+      "title": "Magic & Castles",
+      "color": "#9B5DE5",
+      "icon": "assets/packs/magic-castles/icon.svg",
+      "pages": [
+        {
+          "id": "magic-castles_castle",
+          "title": "Fairytale Castle",
+          "src": "assets/packs/magic-castles/castle.svg"
+        },
+        {
+          "id": "magic-castles_dragon",
+          "title": "Baby Dragon",
+          "src": "assets/packs/magic-castles/dragon.svg"
+        },
+        {
+          "id": "magic-castles_crown",
+          "title": "Royal Crown",
+          "src": "assets/packs/magic-castles/crown.svg"
+        },
+        {
+          "id": "magic-castles_wizard-hat",
+          "title": "Magic Hat & Wand",
+          "src": "assets/packs/magic-castles/wizard-hat.svg"
+        },
+        {
+          "id": "magic-castles_treasure",
+          "title": "Treasure Chest",
+          "src": "assets/packs/magic-castles/treasure.svg"
+        },
+        {
+          "id": "magic-castles_cottage",
+          "title": "Potion Cottage",
+          "src": "assets/packs/magic-castles/cottage.svg"
+        }
+      ],
+      "stickers": [
+        {
+          "id": "magic-castles_stk_gem",
+          "title": "Sparkle Gem",
+          "src": "assets/packs/magic-castles/stickers/gem.svg"
+        },
+        {
+          "id": "magic-castles_stk_mini-crown",
+          "title": "Crown",
+          "src": "assets/packs/magic-castles/stickers/mini-crown.svg"
+        },
+        {
+          "id": "magic-castles_stk_wand",
+          "title": "Magic Wand",
+          "src": "assets/packs/magic-castles/stickers/wand.svg"
+        }
+      ]
+    },
+    {
+      "id": "ocean-nature",
+      "title": "Ocean & Nature",
+      "color": "#2A9D8F",
+      "icon": "assets/packs/ocean-nature/icon.svg",
+      "pages": [
+        {
+          "id": "ocean-nature_whale",
+          "title": "Happy Whale",
+          "src": "assets/packs/ocean-nature/whale.svg"
+        },
+        {
+          "id": "ocean-nature_octopus",
+          "title": "Friendly Octopus",
+          "src": "assets/packs/ocean-nature/octopus.svg"
+        },
+        {
+          "id": "ocean-nature_turtle",
+          "title": "Sea Turtle",
+          "src": "assets/packs/ocean-nature/turtle.svg"
+        },
+        {
+          "id": "ocean-nature_sailboat",
+          "title": "Sunny Sailboat",
+          "src": "assets/packs/ocean-nature/sailboat.svg"
+        },
+        {
+          "id": "ocean-nature_garden",
+          "title": "Flower Garden",
+          "src": "assets/packs/ocean-nature/garden.svg"
+        },
+        {
+          "id": "ocean-nature_treehouse",
+          "title": "Cozy Treehouse",
+          "src": "assets/packs/ocean-nature/treehouse.svg"
+        }
+      ],
+      "stickers": [
+        {
+          "id": "ocean-nature_stk_sun",
+          "title": "Sunny",
+          "src": "assets/packs/ocean-nature/stickers/sun.svg"
+        },
+        {
+          "id": "ocean-nature_stk_shell",
+          "title": "Seashell",
+          "src": "assets/packs/ocean-nature/stickers/shell.svg"
+        },
+        {
+          "id": "ocean-nature_stk_daisy",
+          "title": "Flower",
+          "src": "assets/packs/ocean-nature/stickers/daisy.svg"
+        }
+      ]
+    },
+    {
+      "id": "unicorns",
+      "title": "Unicorns",
+      "color": "#FF70A6",
+      "icon": "assets/packs/unicorns/icon.svg",
+      "pages": [
+        {
+          "id": "unicorns_prancing-unicorn",
+          "title": "Prancing Unicorn",
+          "src": "assets/packs/unicorns/prancing-unicorn.svg"
+        },
+        {
+          "id": "unicorns_unicorn-rainbow",
+          "title": "Rainbow Unicorn",
+          "src": "assets/packs/unicorns/unicorn-rainbow.svg"
+        },
+        {
+          "id": "unicorns_sleepy-unicorn",
+          "title": "Cloud Dreamer",
+          "src": "assets/packs/unicorns/sleepy-unicorn.svg"
+        },
+        {
+          "id": "unicorns_pegasus",
+          "title": "Winged Pegasus",
+          "src": "assets/packs/unicorns/pegasus.svg"
+        },
+        {
+          "id": "unicorns_unicorn-cupcake",
+          "title": "Unicorn Cupcake",
+          "src": "assets/packs/unicorns/unicorn-cupcake.svg"
+        },
+        {
+          "id": "unicorns_unicorn-castle",
+          "title": "Sky Cloud Castle",
+          "src": "assets/packs/unicorns/unicorn-castle.svg"
+        }
+      ],
+      "stickers": [
+        {
+          "id": "unicorns_stk_heart-pink",
+          "title": "Heart",
+          "src": "assets/packs/unicorns/stickers/heart-pink.svg"
+        },
+        {
+          "id": "unicorns_stk_rainbow-sticker",
+          "title": "Rainbow",
+          "src": "assets/packs/unicorns/stickers/rainbow-sticker.svg"
+        },
+        {
+          "id": "unicorns_stk_happy-cloud",
+          "title": "Cloud",
+          "src": "assets/packs/unicorns/stickers/happy-cloud.svg"
+        }
+      ]
+    }
+  ]
+}

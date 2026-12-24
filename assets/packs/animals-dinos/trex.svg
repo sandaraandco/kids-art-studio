@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M130 175 C95 175 95 120 140 120 C155 80 215 75 235 110 C275 85 325 120 305 175 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M869 192.5 C837.5 192.5 837.5 143 878 143 C891.5 107 945.5 102.5 963.5 134 C999.5 111.5 1044.5 143 1026.5 192.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M80 770 Q600 710 1120 770 L1120 840 L80 840 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Back plates -->
+          <polygon points="410,330 455,275 480,350" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="370,415 390,350 440,400" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="335,515 335,450 395,485" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Main dino body -->
+          <path d="M520 175 C675 160 765 225 745 315 C735 355 685 375 630 375 C630 415 655 465 655 545 C655 645 585 715 470 715 C375 715 265 675 185 600 C255 605 320 570 355 500 C390 430 415 340 445 255 C460 200 485 180 520 175 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Belly patch -->
+          <path d="M590 385 C635 445 635 615 535 660 C485 675 445 640 455 555 C465 475 510 400 590 385 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Little arm -->
+          <path d="M640 430 L715 445 C730 455 725 480 705 480 L645 468 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Legs -->
+          <path d="M460 690 L460 755 L525 755 L525 695 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M555 680 L565 745 L625 745 L615 675 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="645" cy="240" r="18" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="649" cy="236" r="7.2" fill="#1A1A1A"/>
+          <path d="M655 320 Q700 335 735 305" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

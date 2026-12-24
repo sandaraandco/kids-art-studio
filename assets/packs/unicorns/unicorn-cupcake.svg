@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M215 255 C160 225 155 180 190 180 C210 180 215 202 215 202 C215 202 220 180 240 180 C275 180 270 225 215 255 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M985.0 176.0 L996.2 204.6 L1026.8 206.4 L1003.1 225.9 L1010.9 255.6 L985.0 239.0 L959.1 255.6 L966.9 225.9 L943.2 206.4 L973.8 204.6 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Horn & Ears -->
+          <polygon points="565,245 600,95 635,245" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="455,285 420,175 515,245" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="745,285 780,175 685,245" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Frosting Swirls -->
+          <path d="M365 465 C335 320 445 235 600 235 C755 235 865 320 835 465 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M335 515 C315 445 415 420 475 465 C535 415 665 415 725 465 C785 420 885 445 865 515 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Cupcake Wrapper -->
+          <polygon points="365,515 835,515 765,785 435,785" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="475" y1="515" x2="505" y2="785" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="600" y1="515" x2="600" y2="785" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="725" y1="515" x2="695" y2="785" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Cute eyes on frosting -->
+          <circle cx="525" cy="365" r="16" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="529" cy="361" r="6.4" fill="#1A1A1A"/>
+          <circle cx="675" cy="365" r="16" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="679" cy="361" r="6.4" fill="#1A1A1A"/>
+          <path d="M570 405 Q600 432 630 405" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

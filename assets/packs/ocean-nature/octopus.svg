@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <circle cx="200" cy="215" r="36" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="255" cy="145" r="24" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="975" cy="225" r="40" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="920" cy="150" r="24" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Octopus Head & Tentacles -->
+          <path d="M415 365 C385 160 815 160 785 365 C785 420 755 460 755 460 C830 485 955 545 945 645 C935 710 855 695 835 630 C815 570 765 555 725 545 C750 610 785 715 725 755 C675 785 635 720 645 630 C625 685 615 780 555 780 C495 780 485 685 505 625 C465 685 435 770 375 745 C320 715 360 605 425 545 C365 565 290 615 265 650 C225 695 160 660 190 595 C235 510 355 470 445 455 C445 455 415 415 415 365 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="530" cy="345" r="22" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="534" cy="341" r="8.8" fill="#1A1A1A"/>
+          <circle cx="670" cy="345" r="22" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="674" cy="341" r="8.8" fill="#1A1A1A"/>
+          <path d="M565 400 Q600 432 635 400" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="275" cy="595" r="18" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="885" cy="615" r="18" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

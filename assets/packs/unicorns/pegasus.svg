@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M215.0 143.0 L225.6 170.4 L254.9 172.0 L232.1 190.6 L239.7 219.0 L215.0 203.0 L190.3 219.0 L197.9 190.6 L175.1 172.0 L204.4 170.4 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M985.0 129.0 L996.8 158.8 L1028.7 160.8 L1004.0 181.2 L1012.0 212.2 L985.0 195.0 L958.0 212.2 L966.0 181.2 L941.3 160.8 L973.2 158.8 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M796 722.5 C757.5 722.5 757.5 662 807 662 C823.5 618 889.5 612.5 911.5 651 C955.5 623.5 1010.5 662 988.5 722.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M150.5 731.25 C113.75 731.25 113.75 673.5 161 673.5 C176.75 631.5 239.75 626.25 260.75 663 C302.75 636.75 355.25 673.5 334.25 731.25 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Feathered Wing -->
+          <path d="M555 450 C435 225 225 235 235 370 C295 365 335 405 345 455 C405 435 445 465 465 510 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Pegasus Body & Horn -->
+          <polygon points="735,205 835,105 775,240" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M695 220 C785 215 845 275 830 340 C815 370 765 375 735 360 C715 405 725 465 725 490 C725 555 705 635 695 735 L635 735 L635 615 L455 615 L455 735 L395 735 L395 570 C355 525 375 445 475 445 L585 445 C615 380 645 265 695 220 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="755" cy="275" r="14" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="759" cy="271" r="5.6000000000000005" fill="#1A1A1A"/>
+          <path d="M395 485 C275 465 215 545 235 635 C285 630 345 585 385 530 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <circle cx="980" cy="165" r="64" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M164 177.5 C132.5 177.5 132.5 128 173 128 C186.5 92 240.5 87.5 258.5 119 C294.5 96.5 339.5 128 321.5 177.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Water Spout -->
+          <path d="M515 320 C495 225 415 190 390 230 C375 255 415 280 445 260" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M545 320 C565 225 645 190 670 230 C685 255 645 280 615 260" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Whale Body -->
+          <path d="M240 535 C230 375 430 315 620 335 C750 350 825 455 885 520 C935 475 995 435 1055 455 C1040 515 990 545 945 555 C990 580 1035 615 1020 655 C965 655 910 615 865 575 C790 660 645 695 475 695 C320 695 245 625 240 535 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Belly stripes -->
+          <path d="M275 595 Q485 655 725 625" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="365" cy="485" r="18" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="369" cy="481" r="7.2" fill="#1A1A1A"/>
+          <path d="M265 555 Q315 585 365 565" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Ocean Waves -->
+          <path d="M60 725 Q180 680 300 725 T540 725 T780 725 T1020 725 L1140 725 L1140 840 L60 840 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

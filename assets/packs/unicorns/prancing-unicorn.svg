@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M215 238.5 C154.5 205.5 149 156 187.5 156 C209.5 156 215 180.2 215 180.2 C215 180.2 220.5 156 242.5 156 C281 156 275.5 205.5 215 238.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M995.0 151.0 L1006.2 179.6 L1036.8 181.4 L1013.1 200.9 L1020.9 230.6 L995.0 214.0 L969.1 230.6 L976.9 200.9 L953.2 181.4 L983.8 179.6 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M70 770 Q600 735 1130 770 L1130 840 L70 840 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Spiral Horn -->
+          <polygon points="735,195 835,95 775,230" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Ears -->
+          <polygon points="695,215 715,150 745,205" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Flowing Mane Sections -->
+          <path d="M675 215 C595 200 545 245 555 295 C585 295 620 275 645 255 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M635 275 C555 275 510 325 525 375 C565 370 605 340 625 315 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Unicorn Body & Head -->
+          <path d="M695 210 C785 205 845 265 830 330 C815 360 765 365 735 350 C715 395 725 455 725 480 C725 545 705 630 695 745 L635 745 L635 615 L455 615 L455 745 L395 745 L395 570 C355 525 375 435 475 435 L585 435 C615 370 645 255 695 210 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Fluffy Tail -->
+          <path d="M395 475 C275 455 215 535 235 625 C285 620 345 575 385 520 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="755" cy="265" r="14" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="759" cy="261" r="5.6000000000000005" fill="#1A1A1A"/>
+          <path d="M475 544.5 C436.5 523.5 433 492 457.5 492 C471.5 492 475 507.4 475 507.4 C475 507.4 478.5 492 492.5 492 C517 492 513.5 523.5 475 544.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <!-- Rainbow Arches -->
+          <path d="M180 650 A420 420 0 0 1 1020 650 L955 650 A355 355 0 0 0 245 650 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M245 650 A355 355 0 0 1 955 650 L890 650 A290 290 0 0 0 310 650 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M310 650 A290 290 0 0 1 890 650 L825 650 A225 225 0 0 0 375 650 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M128 707.5 C82.5 707.5 82.5 636 141 636 C160.5 584 238.5 577.5 264.5 623 C316.5 590.5 381.5 636 355.5 707.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M838 707.5 C792.5 707.5 792.5 636 851 636 C870.5 584 948.5 577.5 974.5 623 C1026.5 590.5 1091.5 636 1065.5 707.5 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Cute Unicorn Head Medallion -->
+          <circle cx="600" cy="545" r="155" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="585,400 600,265 635,400" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="515,435 495,355 565,415" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="685,435 705,355 635,415" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="545" cy="535" r="16" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="549" cy="531" r="6.4" fill="#1A1A1A"/>
+          <circle cx="655" cy="535" r="16" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="659" cy="531" r="6.4" fill="#1A1A1A"/>
+          <path d="M565 595 Q600 622 635 595" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

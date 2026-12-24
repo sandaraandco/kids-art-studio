@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M215.0 149.0 L223.8 172.9 L249.2 173.9 L229.3 189.6 L236.2 214.1 L215.0 200.0 L193.8 214.1 L200.7 189.6 L180.8 173.9 L206.2 172.9 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M1000.0 640.0 L1010.0 666.2 L1038.0 667.6 L1016.2 685.3 L1023.5 712.4 L1000.0 697.0 L976.5 712.4 L983.8 685.3 L962.0 667.6 L990.0 666.2 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="980" cy="185" r="56" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- 3 Ribbon Comet Tails -->
+          <path d="M180 515 C325 465 480 420 635 375 L665 440 C505 510 345 565 180 615 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M150 645 C315 595 475 535 660 460 L685 520 C515 615 335 685 150 730 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M235 405 C365 365 500 330 620 295 L638 350 C505 405 370 445 235 475 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Giant Smiling Star -->
+          <path d="M785.0 200.0 L846.7 340.1 L999.0 355.5 L884.9 457.4 L917.3 607.0 L785.0 530.0 L652.7 607.0 L685.1 457.4 L571.0 355.5 L723.3 340.1 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="740" cy="395" r="16" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="744" cy="391" r="6.4" fill="#1A1A1A"/>
+          <circle cx="830" cy="395" r="16" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="834" cy="391" r="6.4" fill="#1A1A1A"/>
+          <path d="M755 445 Q785 478 815 445" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>

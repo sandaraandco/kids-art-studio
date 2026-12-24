@@ -1,0 +1,32 @@
+:root {
+  /* Tactile Craft-Table Surface Tokens */
+  --bg-desk: #F6F3EC;
+  --bg-tray: #FFFDF8;
+  --bg-card: #FFFFFF;
+  --bg-pill: #EFE9DC;
+  --ink-primary: #242124;
+  --ink-muted: #5C5552;
+  --line-border: #DDD4C3;
+
+  /* Playful Studio Accents */
+  --accent-sun: #FFB703;
+  --accent-sun-ink: #242124;
+  --accent-sky: #219EBC;
+  --accent-sky-soft: #E0F5FA;
+  --accent-berry: #FB5607;
+  --accent-mint: #2A9D8F;
+  --accent-purple: #8338EC;
+  --featured-accent: #FFB703;
+
+  /* 7-Year-Old Touch Ergonomics */
+  --target-min: 56px;
+  --target-ideal: 62px;
+  --radius-card: 18px;
+  --radius-btn: 16px;
+  --radius-pill: 999px;
+  --shadow-tray: 0 4px 16px rgba(36, 33, 36, 0.08);
+  --shadow-paper: 0 10px 30px rgba(36, 33, 36, 0.14);
+
+  /* Typography */
+  --font-ui: "Nunito", "Quicksand", "Segoe UI", system-ui, -apple-system, sans-serif;
+}

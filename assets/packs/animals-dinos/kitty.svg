@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+
+          <path d="M80 760 L1120 760 L1120 840 L80 840 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Ears -->
+          <polygon points="435,235 465,115 550,185" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="765,235 735,115 650,185" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="462,212 480,148 530,192" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="738,212 720,148 670,192" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Head -->
+          <ellipse cx="600" cy="295" rx="170" ry="145" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="530" cy="275" r="18" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="534" cy="271" r="7.2" fill="#1A1A1A"/>
+          <circle cx="670" cy="275" r="18" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="674" cy="271" r="7.2" fill="#1A1A1A"/>
+          <polygon points="582,320 618,320 600,342" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M565 362 Q582 380 600 358 Q618 380 635 362" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Whiskers -->
+          <path d="M405 310 L485 322 M400 348 L485 346 M795 310 L715 322 M800 348 L715 346" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Collar & Bell -->
+          <rect x="515" y="435" width="170" height="32" rx="14" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="600" cy="488" r="24" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Body & Tail -->
+          <path d="M495 467 C445 555 445 695 495 755 L705 755 C755 695 755 555 705 467 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <ellipse cx="600" cy="620" rx="68" ry="88" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M730 690 C845 690 895 570 855 490 C835 465 805 480 818 525 C835 585 795 640 735 640 Z" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Yarn ball -->
+          <circle cx="260" cy="690" r="68" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M205 660 Q260 695 318 655 M200 710 Q260 670 322 715 M245 625 Q265 690 235 755" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        
+</svg>
